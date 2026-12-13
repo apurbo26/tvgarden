@@ -476,8 +476,10 @@ https://cdn.pishow.tv/ott/live/37/master.m3u8
 #EXTINF:-1 tvg-id="7rTPTBcKPdrgn5" group-title="Bengali",DD Bangla (Stream 2)
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index.m3u8
 #EXTINF:-1 tvg-id="glCzEHKt380JpA" group-title="Hindi",DD Bharati (Stream 1)
-https://d2lk5u59tns74c.cloudfront.net/out/v1/67cec794d8b14f9ba21f73924ac65797/index.m3u8
+https://cdn.pishow.tv/ott/live/10/master.m3u8
 #EXTINF:-1 tvg-id="glCzEHKt380JpA" group-title="Hindi",DD Bharati (Stream 2)
+https://d2lk5u59tns74c.cloudfront.net/out/v1/67cec794d8b14f9ba21f73924ac65797/index.m3u8
+#EXTINF:-1 tvg-id="glCzEHKt380JpA" group-title="Hindi",DD Bharati (Stream 3)
 https://fta.ektv.in/live/335/master.m3u8
 #EXTINF:-1 tvg-id="cubHuaNooede4s" group-title="Hindi",DD Bihar (Stream 1)
 https://cdn.pishow.tv/ott/live/35/master.m3u8
@@ -508,15 +510,17 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ceda14583477426aa162a65392d8ea07/in
 #EXTINF:-1 tvg-id="8lvHq1tWK9moHm" group-title="English",DD India (Stream 2)
 https://mumt05.tangotv.in/87NeALx2DDINDIA/index.m3u8
 #EXTINF:-1 tvg-id="8lvHq1tWK9moHm" group-title="English",DD India (Stream 3)
-https://mumbai-edge.smartplaytv.in/DDIndia/index.m3u8
+https://cdn.pishow.tv/ott/live/23/master.m3u8
 #EXTINF:-1 tvg-id="6oaCT3uLdQmaKh" group-title="Hindi",DD Jharkhand (Stream 1)
 https://cdn.pishow.tv/ott/live/1617/master.m3u8
 #EXTINF:-1 tvg-id="6oaCT3uLdQmaKh" group-title="Hindi",DD Jharkhand (Stream 2)
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/e8c3741f8c154d3185831f4e31777fb2/index.m3u8
-#EXTINF:-1 tvg-id="3RFBxxtq5PlDQ7" group-title="Hindi",DD Kashir
+#EXTINF:-1 tvg-id="3RFBxxtq5PlDQ7" group-title="Hindi",DD Kashir (Stream 1)
+https://cdn.pishow.tv/ott/live/16/master.m3u8
+#EXTINF:-1 tvg-id="3RFBxxtq5PlDQ7" group-title="Hindi",DD Kashir (Stream 2)
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/8a59a828e80c49d0958925950cec0204/index.m3u8
 #EXTINF:-1 tvg-id="jDP6MUrSN5cKSo" group-title="Hindi",DD Kisan (Stream 1)
-https://cdn.pishow.tv/ott/live/223/master.m3u8
+https://cdn.pishow.tv/ott/live/9/master.m3u8
 #EXTINF:-1 tvg-id="jDP6MUrSN5cKSo" group-title="Hindi",DD Kisan (Stream 2)
 https://d2lk5u59tns74c.cloudfront.net/out/v1/4f053f2c12a24641bf701fb7f2376750/index.m3u8
 #EXTINF:-1 tvg-id="jDP6MUrSN5cKSo" group-title="Hindi",DD Kisan (Stream 3)
@@ -997,8 +1001,10 @@ https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8
 https://n18syndication.akamaized.net/bpk-tv/Kadak_NW18_MOB/output01/master.m3u8
 #EXTINF:-1 tvg-id="Hc9BzkwPyAWlrm" group-title="Malayalam",Kairali Arabia
 https://samitaorigin.tangotv.in/KAIRALIARABIA/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="hse2gltK8SxDy3" group-title="Malayalam",Kairali News
+#EXTINF:-1 tvg-id="hse2gltK8SxDy3" group-title="Malayalam",Kairali News (Stream 1)
 https://mumt01.tangotv.in/O5aw8Zn3KAIRALINEWS/index.m3u8
+#EXTINF:-1 tvg-id="hse2gltK8SxDy3" group-title="Malayalam",Kairali News (Stream 2)
+https://cdn.pishow.tv/ott/live/1469/master.m3u8
 #EXTINF:-1 tvg-id="HL7SeuRMgwabYh" group-title="Malayalam",Kairali TV (Stream 1)
 https://mumt01.tangotv.in/O5aw8Zn3KAIRALI/index.m3u8
 #EXTINF:-1 tvg-id="HL7SeuRMgwabYh" group-title="Malayalam",Kairali TV (Stream 2)
@@ -1006,6 +1012,8 @@ https://streams.tangotv.in/KAIRALI/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="9tdQOe3oPZhf4V" group-title="Malayalam",Kairali We (Stream 1)
 https://mumt01.tangotv.in/O5aw8Zn3WETV/index.m3u8
 #EXTINF:-1 tvg-id="9tdQOe3oPZhf4V" group-title="Malayalam",Kairali We (Stream 2)
+https://cdn.pishow.tv/ott/live/1530/master.m3u8
+#EXTINF:-1 tvg-id="9tdQOe3oPZhf4V" group-title="Malayalam",Kairali We (Stream 3)
 https://streams.tangotv.in/WETV/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="1eCn3cR7C4rfcg" group-title="Tamil",Kalaignar Murasu (Stream 1)
 https://segment.yuppcdn.net/050522/murasu/playlist.m3u8
@@ -1283,7 +1291,9 @@ https://fta.ektv.in/live/344/master.m3u8
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/MirrorNow.m3u8
 #EXTINF:-1 tvg-id="dpUYAnyE5AAfUq" group-title="English",Mirror Now (Stream 2)
 https://dai.google.com/linear/hls/event/ClPOullTQky5vGPf7fMZ8g/master.m3u8
-#EXTINF:-1 tvg-id="oDuBcM7FxOUaUY" group-title="Tamil",MK Six
+#EXTINF:-1 tvg-id="oDuBcM7FxOUaUY" group-title="Tamil",MK Six (Stream 1)
+https://mumt06.tangotv.in/qYyB8fXVMKSIX/index.m3u8
+#EXTINF:-1 tvg-id="oDuBcM7FxOUaUY" group-title="Tamil",MK Six (Stream 2)
 https://cdn.pishow.tv/ott/live/1253/master.m3u8
 #EXTINF:-1 tvg-id="bvtHI1WuTXM6Ak" group-title="Telugu",Mojo TV
 https://mumt07.tangotv.in/zHjX9OFlMOJOTV/index.m3u8
@@ -1556,6 +1566,8 @@ https://fta.ektv.in/live/603/master.m3u8
 #EXTINF:-1 tvg-id="Js1dlBu7FF9wz6" group-title="English",NewsX World (Stream 1)
 https://samitaorigin.tangotv.in/NEWSXWORLD/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="Js1dlBu7FF9wz6" group-title="English",NewsX World (Stream 2)
+https://cdn.pishow.tv/ott/live/1049/master.m3u8
+#EXTINF:-1 tvg-id="Js1dlBu7FF9wz6" group-title="English",NewsX World (Stream 3)
 https://fta.ektv.in/live/610/master.m3u8
 #EXTINF:-1 tvg-id="6O974hLxHvYpZ0" group-title="Tamil",NH Tamil Gold
 https://d3arbp6l7f096k.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gv6wgpbb4mgwk/playlist.m3u8?ads.ads_cdn=cf&ads.app_domain=APP_DOMAIN&ads.cdn=cf
@@ -2389,7 +2401,9 @@ https://mumbai-edge.smartplaytv.in/V6News/index.m3u8
 https://d1rc86nwwc9fag.cloudfront.net/140622/v6newsdev/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="HO6BsDybwFZDWT" group-title="Telugu",V6 News (Stream 3)
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/V6News.m3u8
-#EXTINF:-1 tvg-id="AxMmLSJkEr50An" group-title="Tamil",Vaanavil TV
+#EXTINF:-1 tvg-id="AxMmLSJkEr50An" group-title="Tamil",Vaanavil TV (Stream 1)
+https://6n3yope4d9ok-hls-live.5centscdn.com/vaanavil/TV.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="AxMmLSJkEr50An" group-title="Tamil",Vaanavil TV (Stream 2)
 https://mumt01.tangotv.in/O5aw8Zn3VAANAVILTV/index.m3u8
 #EXTINF:-1 tvg-id="b7mhdX93k74OWZ" group-title="Gujarati",Valam TV Dayro
 https://samitaorigin.tangotv.in/VALAMDAIRO/SAMITAORIGIN/index.m3u8
