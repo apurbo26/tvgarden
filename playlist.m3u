@@ -295,9 +295,7 @@ https://yuppnimresmum.akamaized.net/240122/bhakti/playlist.m3u8?hdnts=st=1735898
 https://mumbai-edge.smartplaytv.in/BhakthiTv/index.m3u8
 #EXTINF:-1 tvg-id="11mm2krgckDdmX" group-title="Hindi",Bhakti Dhara
 https://newsliveindia.com:4433/bhaktidhara/index.m3u8
-#EXTINF:-1 tvg-id="6Z0ZX4JRDQtQyO" group-title="Hindi",Bhakti Play (Stream 1)
-https://cc-pisq3rszc5kpz.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-pisq3rszc5kpz/OTM/OTM_BhaktiFlix-SCTE_SAMSUNG/playlist.m3u8
-#EXTINF:-1 tvg-id="6Z0ZX4JRDQtQyO" group-title="Hindi",Bhakti Play (Stream 2)
+#EXTINF:-1 tvg-id="6Z0ZX4JRDQtQyO" group-title="Hindi",Bhakti Play
 https://qn-01273-mum-2-07-1---7247-gbsv.http.global.dns.qwilted-cds.cqloud.com/OTM/OTM_BhaktiFlix-SCTE_CDN/playlist.m3u8
 #EXTINF:-1 tvg-id="gGAJzpLs3bP2Is" group-title="Hindi",Bhakti Sagar
 https://mumt05.tangotv.in/87NeALx2BHAKTISAGAR/index.m3u8
@@ -457,9 +455,7 @@ https://mumt04.tangotv.in/m18aqlK4DARSHANATV/index.m3u8
 https://cdn.pishow.tv/ott/live/1453/master.m3u8
 #EXTINF:-1 tvg-id="6u3l6oVG0TuEFi" group-title="Malayalam",Darshana TV (Stream 3)
 https://yuppparoriglin.akamaized.net/181224/smil:darshanatv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="AfFqS4ksrh8KmF" group-title="Hindi",DD Arun Prabha (Stream 1)
-https://cdn.pishow.tv/ott/live/32/master.m3u8
-#EXTINF:-1 tvg-id="AfFqS4ksrh8KmF" group-title="Hindi",DD Arun Prabha (Stream 2)
+#EXTINF:-1 tvg-id="AfFqS4ksrh8KmF" group-title="Hindi",DD Arun Prabha
 https://d2lk5u59tns74c.cloudfront.net/out/v1/308556d9fd1246adb479ef012a39bbfe/index.m3u8
 #EXTINF:-1 tvg-id="NSNMcEbhYyHcvr" group-title="Assamese",DD Assam
 https://d2lk5u59tns74c.cloudfront.net/out/v1/d380bf5c167b4319a46cdd8204bc26b2/index.m3u8
@@ -581,13 +577,17 @@ https://cdn.pishow.tv/ott/live/8/master.m3u8
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/9b91e9007e754db39a8b32c6bfc5b24a/index.m3u8
 #EXTINF:-1 tvg-id="FCckxA9xKjRmBd" group-title="English",DD Urdu (Stream 3)
 https://mumbai-edge.smartplaytv.in/DDUrdu/index.m3u8
-#EXTINF:-1 tvg-id="Vma78Sz4exxJIg" group-title="Hindi",DD Uttar Pradesh
+#EXTINF:-1 tvg-id="Vma78Sz4exxJIg" group-title="Hindi",DD Uttar Pradesh (Stream 1)
+https://cdn.pishow.tv/ott/live/36/master.m3u8
+#EXTINF:-1 tvg-id="Vma78Sz4exxJIg" group-title="Hindi",DD Uttar Pradesh (Stream 2)
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/70d4f6874fa64032a685e3123520f07d/index.m3u8
 #EXTINF:-1 tvg-id="taQrpUS98Q9cUj" group-title="Hindi",DD Uttarakhand (Stream 1)
 https://cdn.pishow.tv/ott/live/17/master.m3u8
 #EXTINF:-1 tvg-id="taQrpUS98Q9cUj" group-title="Hindi",DD Uttarakhand (Stream 2)
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a70323c56ac647c2a8c8fc34e4c73912/index.m3u8
-#EXTINF:-1 tvg-id="mEbS8uqzoCHKUd" group-title="Telugu",DD Yadagiri
+#EXTINF:-1 tvg-id="mEbS8uqzoCHKUd" group-title="Telugu",DD Yadagiri (Stream 1)
+https://cdn.pishow.tv/ott/live/21/master.m3u8
+#EXTINF:-1 tvg-id="mEbS8uqzoCHKUd" group-title="Telugu",DD Yadagiri (Stream 2)
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/c89fa6d6f5864ac29670d6f91cb7e32a/index.m3u8
 #EXTINF:-1 tvg-id="uz8Vz0NLWEuYTb" group-title="Punjabi",Desi Channel (Stream 1)
 https://desichannel.kableone.com/desichannel/master.m3u8
@@ -1023,7 +1023,9 @@ https://live-kanaknews.videostech.cloud/master.m3u8
 https://d1msejlow1t3l4.cloudfront.net/fta/kanaknews/playlist.m3u8
 #EXTINF:-1 tvg-id="zbZiQGQz80vtiG" group-title="Malayalam",Kannur Vision
 https://stream.logichost.in/kannurvision/live/playlist.m3u8
-#EXTINF:-1 tvg-id="dKTtrFcAzjZPS1" group-title="Malayalam",Kappa TV
+#EXTINF:-1 tvg-id="dKTtrFcAzjZPS1" group-title="Malayalam",Kappa TV (Stream 1)
+https://cdn.pishow.tv/ott/live/1123/master.m3u8
+#EXTINF:-1 tvg-id="dKTtrFcAzjZPS1" group-title="Malayalam",Kappa TV (Stream 2)
 https://d1msejlow1t3l4.cloudfront.net/fta/kappatv/playlist.m3u8
 #EXTINF:-1 tvg-id="hbxhAgHip1S3vA" group-title="Kannada",Karnataka News Beat (Stream 1)
 https://stream.ottlive.co.in/newsbeatkarnataka/index.m3u8
@@ -1039,8 +1041,6 @@ https://fta.ektv.in/live/597/master.m3u8
 https://cdn.pishow.tv/ott/live/1237/master.m3u8
 #EXTINF:-1 tvg-id="rZBdScMdsqHH5a" group-title="Hindi",Kaumudy TV (Stream 2)
 https://oqgdrkxby4rm-hls-live.5centscdn.com/kaumudytv/live.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="J4zH8eLhXxExBw" group-title="Hindi",KBC News
-https://stream.ottlive.co.in/kbcnews/index.m3u8
 #EXTINF:-1 tvg-id="Zt7m6gNnIdd9pw" group-title="Hindi",KBP Times
 https://kbpnews.cloud/Kbptimes/Kbptimeslive/video.m3u8
 #EXTINF:-1 tvg-id="cYLbDzx5Xp5btM" group-title="Malayalam",KCN Kasargod
@@ -1097,6 +1097,8 @@ https://streams.tangotv.in/LIVINGINDIANEWS/ORIGIN/index.m3u8
 https://stream.ottlive.co.in/lokmatbharat/index.m3u8
 #EXTINF:-1 tvg-id="VXP5lL9k6DpCj1" group-title="Marathi",Lokshahi News
 https://mumt05.tangotv.in/87NeALx2LOKSAAHI/index.m3u8
+#EXTINF:-1 tvg-id="oWN2iexDP0j3zq" group-title="Tamil",M Nadu TV
+https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/index.m3u8
 #EXTINF:-1 tvg-id="sQi8gO2jivJFzd" group-title="Tamil",Madha TV (Stream 1)
 https://cdn.pishow.tv/ott/live/1265/master.m3u8
 #EXTINF:-1 tvg-id="sQi8gO2jivJFzd" group-title="Tamil",Madha TV (Stream 2)
@@ -1150,7 +1152,7 @@ https://mumt04.tangotv.in/m18aqlK4MALAIMURASUSEITHIGAL/index.m3u8
 #EXTINF:-1 tvg-id="fnsoQPyU57erXp" group-title="Tamil",Malai Murasu TV (Stream 2)
 https://cdn.pishow.tv/ott/live/1606/master.m3u8
 #EXTINF:-1 tvg-id="fnsoQPyU57erXp" group-title="Tamil",Malai Murasu TV (Stream 3)
-https://streams.tangotv.in/MALAIMURASUSEITHIGAL/ORIGIN/index.m3u8
+https://fta.ektv.in/live/690/master.m3u8
 #EXTINF:-1 tvg-id="P1SbvKYDLCKM8T" group-title="Hindi",Mangalmay TV
 https://yupplivegcpusa.yuppcdn.net/100823/mangalmay_1800/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="wy8OM8SKhIndUE" group-title="Hindi",Mango
@@ -1229,7 +1231,9 @@ https://5dd3981940faa.streamlock.net/mercytv/mercytv/playlist.m3u8
 https://mumbai-edge.smartplaytv.in/MercyTV/index.m3u8
 #EXTINF:-1 tvg-id="1XJd7qpYUEcBIn" group-title="Hindi",Mercy TV (Stream 3)
 https://samitaorigin.tangotv.in/MERCYTV/SAMITAORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="4RxcyPtBPh6UEs" group-title="Telugu",Metro TV
+#EXTINF:-1 tvg-id="4RxcyPtBPh6UEs" group-title="Telugu",Metro TV (Stream 1)
+https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8
+#EXTINF:-1 tvg-id="4RxcyPtBPh6UEs" group-title="Telugu",Metro TV (Stream 2)
 https://stream.ottlive.co.in/metrotv/index.m3u8
 #EXTINF:-1 tvg-id="4YuHmguvOwBKqp" group-title="Punjabi",Mh 1 Music
 https://livestream.jswk.online/playlisttest/live/playlist.m3u8
@@ -1410,7 +1414,7 @@ https://stream.ottlive.co.in/news24/index.m3u8
 #EXTINF:-1 tvg-id="XU1pPRdrhxTkPQ" group-title="Hindi",News 24 (Stream 2)
 https://mumt01.tangotv.in/O5aw8Zn3NEWS24/index.m3u8
 #EXTINF:-1 tvg-id="XU1pPRdrhxTkPQ" group-title="Hindi",News 24 (Stream 3)
-https://tvsen5.aynaott.com/News24/index.m3u8
+https://cdn.pishow.tv/ott/live/253/master.m3u8
 #EXTINF:-1 tvg-id="iN3W9uJe2tQ6PS" group-title="Hindi",News 24 MP & Chhattisgarh (Stream 1)
 https://mumt04.tangotv.in/m18aqlK4NEWS24MPCG/index.m3u8
 #EXTINF:-1 tvg-id="iN3W9uJe2tQ6PS" group-title="Hindi",News 24 MP & Chhattisgarh (Stream 2)
@@ -1569,8 +1573,6 @@ https://samitaorigin.tangotv.in/CHAUKASTV/SAMITAORIGIN/index.m3u8
 https://mumt01.tangotv.in/O5aw8Zn3NORTHEASTLIVE/index.m3u8
 #EXTINF:-1 tvg-id="xDkmitqKfm7EAR" group-title="English",Northeast Live (Stream 2)
 https://server.thelegitpro.in/northeastlive/northeastlive/index.fmp4.m3u8
-#EXTINF:-1 tvg-id="xDkmitqKfm7EAR" group-title="English",Northeast Live (Stream 3)
-https://fta.ektv.in/live/674/master.m3u8
 #EXTINF:-1 tvg-id="bu6VQbaXMtVwLK" group-title="Hindi",NSC9 News
 https://legitpro.co.in/nsc9/index.m3u8
 #EXTINF:-1 tvg-id="lvwOqF9rPI5a1c" group-title="Telugu",NTV Telugu (Stream 1)
@@ -1637,6 +1639,8 @@ https://fta.ektv.in/live/695/master.m3u8
 https://cdn.pishow.tv/ott/live/1383/master.m3u8
 #EXTINF:-1 tvg-id="JbHPtLWtt2xU3p" group-title="Tamil",Peppers TV (Stream 2)
 https://d1msejlow1t3l4.cloudfront.net/fta/peppers/playlist.m3u8
+#EXTINF:-1 tvg-id="2iSNLB29xcqhee" group-title="Malayalam",Periyar Vision
+https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8
 #EXTINF:-1 tvg-id="SG9Ve3JSbgUv0y" group-title="English",Pickleball Now
 https://distro-timesgroup.vgcdn.net/vglive-sk-843549/playlist.m3u8
 #EXTINF:-1 tvg-id="4pYcVHobR81E70" group-title="Punjabi",Pitaara (Stream 1)
@@ -1800,9 +1804,9 @@ https://samitaorigin.tangotv.in/PUNJABITV/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="W6BLborN8SuFdq" group-title="Tamil",Puthiya Thalaimurai (Stream 1)
 https://streams.tangotv.in/PUTHIYATHALAIMURAI/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="W6BLborN8SuFdq" group-title="Tamil",Puthiya Thalaimurai (Stream 2)
-https://segment.yuppcdn.net/240122/puthiya/playlist.m3u8
+https://cdn.pishow.tv/ott/live/1261/master.m3u8
 #EXTINF:-1 tvg-id="W6BLborN8SuFdq" group-title="Tamil",Puthiya Thalaimurai (Stream 3)
-https://mumbai-edge.smartplaytv.in/Puthiyathalaimurai/index.m3u8
+https://segment.yuppcdn.net/240122/puthiya/playlist.m3u8
 #EXTINF:-1 tvg-id="gdBQBhYi6BjCc2" group-title="Tamil",Puthiya Thalaimurai Express
 https://samitaorigin.tangotv.in/PUTHIYAEXPRESS/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="V0xFZR1j8SWBFI" group-title="Tamil",Puthuyugam TV
@@ -1866,7 +1870,7 @@ https://mumt01.tangotv.in/O5aw8Zn3RANG/index.m3u8
 #EXTINF:-1 tvg-id="Y6bfeyNhdyn6WQ" group-title="Assamese",Rang (Stream 2)
 https://cdn.pishow.tv/ott/live/10017/master.m3u8
 #EXTINF:-1 tvg-id="Y6bfeyNhdyn6WQ" group-title="Assamese",Rang (Stream 3)
-https://fta.ektv.in/live/673/master.m3u8
+https://streams.tangotv.in/RANG/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="5LYH9FEUyEjfRK" group-title="Malayalam",Real News Kerala
 https://bk7l298nyx53-hls-live.5centscdn.com/realnews/e7dee419f91aa9e65939d3677fb9c4f5.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="pnGJggUdajYfof" group-title="Assamese",Rengoni (Stream 1)
@@ -2087,8 +2091,6 @@ https://cdn.pishow.tv/ott/live/457/master.m3u8
 https://6284rn2xr7xv-hls-live.wmncdn.net/shubhsandeshtv1/live123.stream/index.m3u8
 #EXTINF:-1 tvg-id="ZmXNNTCojJYO9C" group-title="Hindi",Shubhsandesh TV (Stream 3)
 https://fta.ektv.in/live/627/master.m3u8
-#EXTINF:-1 tvg-id="KmoDUczJlfW2ys" group-title="Hindi",Sindh TV
-https://samitaorigin.tangotv.in/SINDHTV/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="qHtxGQXGYl7TWU" group-title="Kannada",Siri Kannada
 https://samitaorigin.tangotv.in/SIRIKANNADA/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="4VE8AYBTYbd8ii" group-title="Tamil",Sirippoli TV
@@ -2149,6 +2151,8 @@ https://ott.livelegitpro.in/sudarshannews/sudarshannews/index.m3u8
 https://streams.tangotv.in/SUDARSHANNEWS/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="X0sKRjWOgoPPwF" group-title="Malayalam",Sun Surya
 https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8
+#EXTINF:-1 tvg-id="41uGNC4xOLrwVn" group-title="Tamil",Suriya TV
+https://stream.ottlive.co.in/suryatvtamil/index.m3u8
 #EXTINF:-1 tvg-id="9XCIxSDz7ScIo3" group-title="Tamil",Suriyan TV
 https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8
 #EXTINF:-1 tvg-id="o65VzdwgjwFLTP" group-title="Hindi",Surya Samachar
@@ -2171,6 +2175,8 @@ https://player.mslivestream.net/tamil/ac206e74d75b285755ee4924df87d951.sdp/playl
 https://player.mslivestream.net/svbc/2e628d7e1b65d31254fd7705ff7ee64d.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="InMrRPKB3gcfMQ" group-title="Kannada",SVBC 3 (Stream 2)
 https://mumt01.tangotv.in/O5aw8Zn3SVBC3KANNADA/index.m3u8
+#EXTINF:-1 tvg-id="InMrRPKB3gcfMQ" group-title="Kannada",SVBC 3 (Stream 3)
+https://cdn.pishow.tv/ott/live/1517/master.m3u8
 #EXTINF:-1 tvg-id="ndILIWDfYYALQt" group-title="Hindi",SVBC 4 (Stream 1)
 https://player.mslivestream.net/mslive/13a2927187b9700ae7ea82d7841d5b68.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="ndILIWDfYYALQt" group-title="Hindi",SVBC 4 (Stream 2)
@@ -2351,8 +2357,10 @@ https://stream.ottlive.co.in/vandebharatnews/index.m3u8
 https://mumt01.tangotv.in/O5aw8Zn3VANITHA/index.m3u8
 #EXTINF:-1 tvg-id="A7LdOy3OF3CcNr" group-title="Telugu",Vanitha TV (Stream 2)
 https://cdn.pishow.tv/ott/live/393/master.m3u8
-#EXTINF:-1 tvg-id="0z8ZP8wK11d9g0" group-title="Tamil",Vasanth TV
+#EXTINF:-1 tvg-id="0z8ZP8wK11d9g0" group-title="Tamil",Vasanth TV (Stream 1)
 https://mumt04.tangotv.in/m18aqlK4VASANTHTV/index.m3u8
+#EXTINF:-1 tvg-id="0z8ZP8wK11d9g0" group-title="Tamil",Vasanth TV (Stream 2)
+https://fta.ektv.in/live/228/master.m3u8
 #EXTINF:-1 tvg-id="uB9b1yC5eoa9ay" group-title="Malayalam",VBC News
 https://live.skystream.in/live/vbcthdpza/index.m3u8
 #EXTINF:-1 tvg-id="882oQzFer2XWM9" group-title="Hindi",Vedic (Stream 1)
